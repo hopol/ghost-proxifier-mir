@@ -21,18 +21,24 @@
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="zh_CN">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Ghost Proxifier Pro - Process-Level Transparent Proxy">
-    <meta name="twitter:description" content="A process-level proxy tool that is easier to use, cheaper, and higher-performing than traditional Proxifier. Fully free and open-source, featuring 1-click proxying.">
+    <meta name="twitter:description" content="A process-level proxy tool with a modern interface and one-click proxying. Free to use, with professional features unlocked.">
     <meta name="twitter:image" content="https://ghostproxifier.com/hero.png">
 
-    <!-- Canonical -->
+    <!-- Canonical and language alternatives -->
     <link rel="canonical" href="https://ghostproxifier.com/">
+    <link rel="alternate" hreflang="en" href="https://ghostproxifier.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://ghostproxifier.com/index_zh.html">
+    <link rel="alternate" hreflang="x-default" href="https://ghostproxifier.com/">
     <link rel="icon" type="image/png" href="logo.png">
 
-    <link rel="stylesheet" href="index.css?v=1.2.2-spec">
+    <link rel="stylesheet" href="index.css?v=1.3.0-spec">
+    <link rel="stylesheet" href="site-navigation.css">
+    <link rel="stylesheet" href="plugin-showcase.css">
     <style>
         .spec-cards {
             display: grid !important;
@@ -242,10 +248,12 @@
                 <li><a href="#features">Features</a></li>
                 <li><a href="#comparison">Comparison</a></li>
                 <li><a href="#pricing">Pricing</a></li>
+                <li><a href="docs-quickstart-en.html">Quick Start</a></li>
+                <li><a href="https://store.ghostproxifier.com/v1/" target="_blank" rel="noopener noreferrer">Plugin Store</a></li>
                 <li><a href="docs-plugin-sdk.html" title="Ghost Proxifier Plugin SDK Developer Guide">Plugin SDK</a></li>
                 <li><a href="https://github.com/liliBestCoder/ghost-proxifier-pro" target="_blank" title="Ghost Proxifier Pro Official GitHub Repository">GitHub</a></li>
                 <li><a href="https://t.me/ghostproxifier" target="_blank">Join Community</a></li>
-                <li><a href="index_zh.html" class="lang-switch">中文</a></li>
+                <li><a href="index_zh.html" class="lang-switch" lang="zh-CN" hreflang="zh-CN">中文</a></li>
             </ul>
         </div>
     </nav>
@@ -261,7 +269,7 @@
                 <div class="hero-btns">
                     <div class="spec-cards">
                         <!-- Spec Card 1: Windows MSI Installer -->
-                        <a href="https://gh-proxy.com/github.com/liliBestCoder/ghost-proxifier-pro/releases/download/v1.2.2/GhostProxifier-1.2.2-win64.msi"
+                        <a href="https://gh-proxy.com/github.com/liliBestCoder/ghost-proxifier-pro/releases/download/v1.3.0/GhostProxifier-1.3.0-win64.msi"
                             class="spec-card primary-spec" title="Download Ghost Proxifier Pro Windows Installer">
                             <div class="spec-card-top">
                                 <span class="spec-badge msi-badge">.MSI INSTALLER</span>
@@ -272,13 +280,13 @@
                                 <p class="spec-card-desc">Deep system integration with seamless in-app auto updates</p>
                             </div>
                             <div class="spec-card-action msi-action">
-                                <span>Download MSI (5.0 MB)</span>
+                                <span>Download MSI (7.7 MB)</span>
                                 <span class="spec-arrow">→</span>
                             </div>
                         </a>
 
                         <!-- Spec Card 2: Portable Archive -->
-                        <a href="https://gh-proxy.com/github.com/liliBestCoder/ghost-proxifier-pro/releases/download/v1.2.2/GhostProxifier-1.2.2-portable-win64.zip"
+                        <a href="https://gh-proxy.com/github.com/liliBestCoder/ghost-proxifier-pro/releases/download/v1.3.0/GhostProxifier-1.3.0-portable-win64.zip"
                             class="spec-card secondary-spec" title="Download Ghost Proxifier Pro Portable ZIP Package">
                             <div class="spec-card-top">
                                 <span class="spec-badge zip-badge">.ZIP PORTABLE</span>
@@ -289,12 +297,13 @@
                                 <p class="spec-card-desc">Extract & run anywhere, isolated config, zero install trace</p>
                             </div>
                             <div class="spec-card-action zip-action">
-                                <span>Download ZIP (4.3 MB)</span>
+                                <span>Download ZIP (5.5 MB)</span>
                                 <span class="spec-arrow">→</span>
                             </div>
                         </a>
                     </div>
-                    <p class="version">Version 1.2.2 • For Windows 10 / 11 (64-bit)</p>
+                    <p class="getting-started">New here? <a href="docs-quickstart-en.html">Set up your first application →</a></p>
+                    <p class="version">Version 1.3.0 • For Windows 10 / 11 (64-bit)</p>
                 </div>
             </div>
         </div>
@@ -324,7 +333,7 @@
                 <div class="feature-item">
                     <div class="icon">🚄</div>
                     <h3>High-Performance Core</h3>
-                    <p>A high-speed engine built with C++ that achieves kernel-level forwarding through underlying drivers, eliminating latency and jitter for maximum stability.</p>
+                    <p>A C++ user-mode engine that routes target application connections through Winsock hooks, without virtual adapters or kernel drivers.</p>
                 </div>
                 <div class="feature-item">
                     <div class="icon">✨</div>
@@ -332,6 +341,70 @@
                     <p>Ditch the complex and rigid design of old-school software. Enjoy a clean, interactive, modern flat UI that makes proxy management effortless.</p>
                 </div>
             </div>
+        </div>
+    </section>
+
+    <section id="plugins" class="plugin-showcase" aria-labelledby="plugins-title">
+        <div class="container">
+            <div class="plugin-section-header">
+                <div>
+                    <p class="plugin-eyebrow">PLUGIN ECOSYSTEM</p>
+                    <h2 id="plugins-title">Extend your Ghost workbench</h2>
+                    <p class="plugin-section-intro">Launch separate browser profiles, review traffic, forward ports, or connect AI Agents to traffic analysis and developer credentials.</p>
+                </div>
+                <a class="btn-primary-sm plugin-store-link" href="https://store.ghostproxifier.com/v1/" target="_blank" rel="noopener noreferrer">Browse Plugin Store <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="plugin-grid">
+                <a class="plugin-card" data-plugin-id="com.ghostproxifier.chrome-launcher" href="https://store.ghostproxifier.com/v1/" target="_blank" rel="noopener noreferrer" aria-label="Open the Plugin Store to browse Chrome Launcher">
+                    <div class="plugin-card-top"><img class="plugin-icon" src="icons/plugins/chrome-launcher.png" alt="" width="48" height="48" loading="lazy" decoding="async"><span class="plugin-label">Free</span></div>
+                    <h3>Chrome Launcher</h3>
+                    <p class="plugin-description">Give each Chrome instance its own data directory, Target name and upstream node. Start and stop instances from one place.</p>
+                    <span class="plugin-card-action">Browse the store <span aria-hidden="true">↗</span></span>
+                </a>
+                <a class="plugin-card" data-plugin-id="com.ghostproxifier.flow-stats" href="https://store.ghostproxifier.com/v1/" target="_blank" rel="noopener noreferrer" aria-label="Open the Plugin Store to browse Flow Stats">
+                    <div class="plugin-card-top"><img class="plugin-icon" src="icons/plugins/flow-stats.png" alt="" width="48" height="48" loading="lazy" decoding="async"><span class="plugin-label">Free</span></div>
+                    <h3>Flow Stats</h3>
+                    <p class="plugin-description">Record process traffic, review historical totals and daily usage, and compare traffic by process or upstream node.</p>
+                    <span class="plugin-card-action">Browse the store <span aria-hidden="true">↗</span></span>
+                </a>
+                <a class="plugin-card" data-plugin-id="com.qtvz.xieyos.port-forwarder" href="https://store.ghostproxifier.com/v1/" target="_blank" rel="noopener noreferrer" aria-label="Open the Plugin Store to browse Port Forwarder">
+                    <div class="plugin-card-top"><img class="plugin-icon" src="icons/plugins/port-forwarder.png" alt="" width="48" height="48" loading="lazy" decoding="async"><span class="plugin-label">Free</span></div>
+                    <h3>Port Forwarder</h3>
+                    <p class="plugin-description">Forward local ports to remote hosts over TCP or UDP, either directly or through a Ghost upstream proxy.</p>
+                    <span class="plugin-card-action">Browse the store <span aria-hidden="true">↗</span></span>
+                </a>
+                <a class="plugin-card" data-plugin-id="com.ghostproxifier.snagbox" href="https://store.ghostproxifier.com/v1/" target="_blank" rel="noopener noreferrer" aria-label="Open the Plugin Store to browse Snagbox">
+                    <div class="plugin-card-top"><img class="plugin-icon" src="icons/plugins/snagbox.png" alt="" width="48" height="48" loading="lazy" decoding="async"><span class="plugin-label plugin-label--paid">Paid</span></div>
+                    <h3>Snagbox</h3>
+                    <p class="plugin-description">Capture application traffic into SQLite and let AI Agents query and analyze it through a standard MCP connection.</p>
+                    <span class="plugin-card-action">Browse the store <span aria-hidden="true">↗</span></span>
+                </a>
+                <a class="plugin-card" data-plugin-id="com.ghostproxifier.pat-all-in-one" href="https://store.ghostproxifier.com/v1/" target="_blank" rel="noopener noreferrer" aria-label="Open the Plugin Store to browse PAT All in One">
+                    <div class="plugin-card-top"><img class="plugin-icon" src="icons/plugins/pat-all-in-one.png" alt="" width="48" height="48" loading="lazy" decoding="async"><span class="plugin-label plugin-label--paid">Paid</span></div>
+                    <h3>PAT All in One</h3>
+                    <p class="plugin-description">Manage Git, OpenSSH and developer CLI credentials in Ghost's encrypted vault, with per-process injection and local MCP support.</p>
+                    <span class="plugin-card-action">Browse the store <span aria-hidden="true">↗</span></span>
+                </a>
+                <a class="plugin-card" data-plugin-id="com.ghostproxifier.events-viewer" href="https://store.ghostproxifier.com/v1/" target="_blank" rel="noopener noreferrer" aria-label="Open the Plugin Store to browse Events Viewer">
+                    <div class="plugin-card-top"><img class="plugin-icon" src="icons/plugins/events-viewer.svg" alt="" width="48" height="48" loading="lazy" decoding="async"><span class="plugin-label">SDK example</span></div>
+                    <h3>Events Viewer</h3>
+                    <p class="plugin-description">Watch the latest 200 control-plane events in an embedded panel. A small SDK example for learning the event-stream API.</p>
+                    <span class="plugin-card-action">Browse the store <span aria-hidden="true">↗</span></span>
+                </a>
+                <a class="plugin-card" data-plugin-id="com.ghostproxifier.showcase" href="https://store.ghostproxifier.com/v1/" target="_blank" rel="noopener noreferrer" aria-label="Open the Plugin Store to browse Plugin Showcase">
+                    <div class="plugin-card-top"><img class="plugin-icon" src="icons/plugins/showcase.svg" alt="" width="48" height="48" loading="lazy" decoding="async"><span class="plugin-label">Reference</span></div>
+                    <h3>Plugin Showcase</h3>
+                    <p class="plugin-description">Explore the v1 plugin capabilities and permission model in the official reference plugin before building your own.</p>
+                    <span class="plugin-card-action">Browse the store <span aria-hidden="true">↗</span></span>
+                </a>
+                <a class="plugin-card plugin-card--developer" href="docs-plugin-sdk.html#quickstart">
+                    <div class="plugin-card-top"><span class="plugin-icon plugin-developer-icon" aria-hidden="true">&lt;/&gt;</span><span class="plugin-label">For developers</span></div>
+                    <h3>Build your own plugin</h3>
+                    <p class="plugin-description">Start with a runnable template in the public SDK. Follow the guide to package, test and submit your plugin.</p>
+                    <span class="plugin-card-action">Read the developer guide <span aria-hidden="true">→</span></span>
+                </a>
+            </div>
+            <p class="plugin-install-note">Browse on the web, then install and enable plugins in the client's Plugin Center → Plugin Store.</p>
         </div>
     </section>
 
@@ -354,7 +427,7 @@
                     <ul>
                         <li class="good">Modern, flat user interface</li>
                         <li class="good">Minimalist setup, 1-click proxy</li>
-                        <li class="good">100% free and open-source, ultimate value</li>
+                        <li class="good">Free to use, with professional features unlocked</li>
                         <li class="good">Optimized specifically for high concurrency</li>
                     </ul>
                 </div>
@@ -426,6 +499,7 @@
                     <span>Ghost Proxifier</span>
                 </div>
                 <div class="contact-info">
+                    <a href="https://store.ghostproxifier.com/v1/" target="_blank" rel="noopener noreferrer" style="color: var(--text-dim); text-decoration: none; margin-right: 20px;">Plugin Store</a>
                     <a href="docs-plugin-sdk.html" style="color: var(--text-dim); text-decoration: none; margin-right: 20px; transition: color 0.2s;" onmouseover="this.style.color='var(--primary)'" onmouseout="this.style.color='var(--text-dim)'">Plugin SDK Docs</a>
                     <a href="https://github.com/liliBestCoder/ghost-proxifier-pro" target="_blank" style="color: var(--text-dim); text-decoration: none; margin-right: 20px; transition: color 0.2s;" onmouseover="this.style.color='var(--primary)'" onmouseout="this.style.color='var(--text-dim)'">GitHub Repo</a>
                     <a href="https://t.me/ghostproxifier" target="_blank">Contact Us (Telegram: @ghostproxifier)</a>
