@@ -77,26 +77,43 @@
 <table>
   <tbody><tr>
     <td width="33%" valign="top">
-      <a href="https://github.com/liliBestCoder/ghost-chrome-launcher" target="_blank"><img src="icons/plugins/chrome-launcher.png" width="44" height="44" alt="Chrome 多开" /></a><br>
+      <a href="https://github.com/liliBestCoder/ghost-chrome-launcher" target="_blank"><img src="icons/plugins/chrome-launcher.png?v=1.0.2" width="44" height="44" alt="Chrome 多开" /></a><br>
       <b><a href="https://github.com/liliBestCoder/ghost-chrome-launcher" target="_blank">Chrome 多开</a></b> &nbsp;<code>免费</code><br>
       <sub>为每个实例绑定独立数据目录、Target 别名与上游节点，一键多开隔离出口 IP。</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/liliBestCoder/ghost-chatgpt-launcher" target="_blank"><img src="icons/plugins/chatgpt-launcher.png" width="44" height="44" alt="ChatGPT 多开器" /></a><br>
+      <b><a href="https://github.com/liliBestCoder/ghost-chatgpt-launcher" target="_blank">ChatGPT 多开器</a></b> &nbsp;<code>免费</code><br>
+      <sub>多个账号同时登录，各用独立数据目录，可分别选择直连或上游节点。</sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/liliBestCoder/ghost-flow-stats" target="_blank"><img src="icons/plugins/flow-stats.png" width="44" height="44" alt="流量历史" /></a><br>
       <b><a href="https://github.com/liliBestCoder/ghost-flow-stats" target="_blank">流量历史</a></b> &nbsp;<code>免费</code><br>
       <sub>后台持续采样写入本地 SQLite，提供趋势图、热力图、Top 排行与月度配额监控。</sub>
     </td>
+  </tr></tbody>
+  <tbody><tr>
     <td width="33%" valign="top">
       <a href="https://github.com/xieyos/ghost-plugin-port-forwarder" target="_blank"><img src="icons/plugins/port-forwarder.png" width="44" height="44" alt="端口转发" /></a><br>
       <b><a href="https://github.com/xieyos/ghost-plugin-port-forwarder" target="_blank">端口转发</a></b> &nbsp;<code>免费</code><br>
       <sub>将本机端口映射到远端地址，完整支持 TCP / UDP，可直连或经上游节点转发。</sub>
     </td>
-  </tr></tbody>
-  <tbody><tr>
     <td width="33%" valign="top">
       <a href="https://github.com/liliBestCoder/snagbox" target="_blank"><img src="icons/plugins/snagbox.png" width="44" height="44" alt="茄盒 Snagbox" /></a><br>
       <b><a href="https://github.com/liliBestCoder/snagbox" target="_blank">茄盒 Snagbox</a></b> &nbsp;<code>付费</code><br>
       <sub>面向 AI Agent 的流量采集与分析工具，落盘 SQLite 并通过 MCP 供 Agent 查询。</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/liliBestCoder/ghost-plugin-tunnels" target="_blank"><img src="icons/plugins/tunnels.png" width="44" height="44" alt="隧道" /></a><br>
+      <b><a href="https://github.com/liliBestCoder/ghost-plugin-tunnels" target="_blank">隧道</a></b> &nbsp;<code>付费</code><br>
+      <sub>管理 SSH 端口转发和 FRP 隧道，断线自动重连。免费试用 7 天。</sub>
+    </td>
+  </tr></tbody>
+  <tbody><tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/liliBestCoder/ghost-pat-all-in-one" target="_blank"><img src="icons/plugins/pat-all-in-one.png" width="44" height="44" alt="PAT All in One" /></a><br>
+      <b><a href="https://github.com/liliBestCoder/ghost-pat-all-in-one" target="_blank">PAT All in One</a></b> &nbsp;<code>付费</code><br>
+      <sub>加密托管 Git、SSH 等凭据，按进程授权，支持本地 MCP。免费试用 7 天。</sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/liliBestCoder/ghost-plugin-events-viewer" target="_blank"><img src="icons/plugins/events-viewer.svg" width="44" height="44" alt="事件查看器" /></a><br>
@@ -136,6 +153,8 @@
 
 ## 核心特性
 
+- **[启动台](#启动台)（v1.3.1 新增）** — 按 `Alt+Shift+G` 搜索并启动已配置的应用或代理终端，也可以直接切换到正在运行的窗口。
+- **[AI Agent 路由 Skills](#ai-agent-路由-skills)** — 在提示词开头加上 `/upstream` 或 `/no-upstream`，为本轮终端命令选择上游代理或本地直连。
 - **系统级安全服务与零明文凭据保护（v1.3.0+）**：独立 Windows 安全服务（Watchdog）统一加密存盘上游凭据并代发 `CONNECT` 握手，其他进程无法解密；目标密钥不落盘、不经环境变量，由注入器直注指定进程内存，全程零明文泄露。
 - **TCP & UDP 双协议完整支持**：全量接管目标进程网络流量。无论是 HTTP/HTTPS 等 TCP 连接，还是游戏、语音、DNS 等 UDP 数据包，均可通过 SOCKS5 / HTTP 代理透明转发。
 - **免装虚拟网卡，零内核驱动**：无需安装 TUN/TAP 虚拟网卡，不走 WFP 内核驱动，不修改系统全局路由表。极度轻量，单进程精准接管，不污染其他网络，杜绝系统蓝屏或断网风险。
@@ -149,34 +168,43 @@
 
 ## 已支持应用
 
-<table width="100%" style="table-layout: fixed;">
-  <tr>
-    <td align="center" width="10%"><img src="icons/chrome.exe.png" width="40" alt="Chrome"><br><sub>Chrome</sub></td>
-    <td align="center" width="10%"><img src="icons/msedge.exe.png" width="40" alt="MS Edge"><br><sub>MS Edge</sub></td>
-    <td align="center" width="10%"><img src="icons/firefox.exe.png" width="40" alt="Firefox"><br><sub>Firefox</sub></td>
-    <td align="center" width="10%"><img src="icons/claude_desktop.png" width="40" alt="Claude Desktop"><br><sub>Claude Desktop</sub></td>
-    <td align="center" width="10%"><img src="icons/claude.exe.png" width="40" alt="Claude Code"><br><sub>Claude Code</sub></td>
-    <td align="center" width="10%"><img src="icons/Codex.png" width="40" alt="Codex"><br><sub>Codex</sub></td>
-    <td align="center" width="10%"><img src="icons/antigravity.exe.png" width="40" alt="Antigravity"><br><sub>Antigravity</sub></td>
-    <td align="center" width="10%"><img src="icons/node.png" width="40" alt="Node.js"><br><sub>Node.js</sub></td>
-    <td align="center" width="10%"><img src="icons/python.exe.png" width="40" alt="Python"><br><sub>Python</sub></td>
-    <td align="center" width="10%"><img src="icons/ssh.png" width="40" alt="SSH"><br><sub>SSH</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="icons/finalshell.exe.png" width="40" alt="FinalShell"><br><sub>FinalShell</sub></td>
-    <td align="center"><img src="icons/xshell.exe.png" width="40" alt="Xshell"><br><sub>Xshell</sub></td>
-    <td align="center"><img src="icons/mysqlworkbench.exe.png" width="40" alt="MySQL Workbench"><br><sub>MySQL Workbench</sub></td>
-    <td align="center"><img src="icons/bluestacks_x.png" width="40" alt="BlueStacks X"><br><sub>BlueStacks X</sub></td>
-    <td align="center"><img src="icons/cmd.exe.png" width="40" alt="CMD"><br><sub>CMD</sub></td>
-    <td align="center"><img src="icons/powershell.exe.png" width="40" alt="PowerShell"><br><sub>PowerShell</sub></td>
-    <td align="center"><img src="icons/cf.exe.png" width="40" alt="CF (穿越火线)"><br><sub>CF</sub></td>
-    <td align="center"><img src="icons/hyperdown.png" width="40" alt="HyperDown"><br><sub>HyperDown</sub></td>
-    <td align="center"><img src="icons/mstsc.exe.png" width="40" alt="MSTSC (远程桌面)"><br><sub>MSTSC</sub></td>
-    <td align="center"><img src="icons/multilogin.exe.png" width="40" alt="Multilogin"><br><sub>Multilogin</sub></td>
-  </tr>
-</table>
+<!-- apps:start -->
+<p align="left">
+  <img src="icons/apps/chrome.svg" width="97" height="96" alt="Chrome">
+  <img src="icons/apps/msedge.svg" width="97" height="96" alt="MS Edge">
+  <img src="icons/apps/firefox.svg" width="97" height="96" alt="Firefox">
+  <img src="icons/apps/chatgpt.svg" width="97" height="96" alt="ChatGPT">
+  <img src="icons/apps/gemini.svg" width="97" height="96" alt="Gemini">
+  <img src="icons/apps/claude_desktop.svg" width="97" height="96" alt="Claude Desktop">
+  <img src="icons/apps/claude.svg" width="97" height="96" alt="Claude Code">
+  <img src="icons/apps/codex.svg" width="97" height="96" alt="Codex">
+  <img src="icons/apps/antigravity.svg" width="97" height="96" alt="Antigravity">
+  <img src="icons/apps/deepseek-harness.svg" width="97" height="96" alt="DeepSeek Harness">
+  <img src="icons/apps/artcraft-launcher.svg" width="97" height="96" alt="ArtCraft Launcher">
+  <img src="icons/apps/fork.svg" width="97" height="96" alt="Fork">
+  <img src="icons/apps/git.svg" width="97" height="96" alt="Git">
+  <img src="icons/apps/node.svg" width="97" height="96" alt="Node.js">
+  <img src="icons/apps/python.svg" width="97" height="96" alt="Python">
+  <img src="icons/apps/ssh.svg" width="97" height="96" alt="SSH">
+  <img src="icons/apps/cmd.svg" width="97" height="96" alt="CMD">
+  <img src="icons/apps/powershell.svg" width="97" height="96" alt="PowerShell">
+  <img src="icons/apps/unigetui.svg" width="97" height="96" alt="UniGetUI">
+  <img src="icons/apps/finalshell.svg" width="97" height="96" alt="FinalShell">
+  <img src="icons/apps/xshell.svg" width="97" height="96" alt="Xshell">
+  <img src="icons/apps/mysqlworkbench.svg" width="97" height="96" alt="MySQL Workbench">
+  <img src="icons/apps/mstsc.svg" width="97" height="96" alt="MSTSC (远程桌面)">
+  <img src="icons/apps/rclone-manager.svg" width="97" height="96" alt="RClone Manager">
+  <img src="icons/apps/multilogin.svg" width="97" height="96" alt="Multilogin">
+  <img src="icons/apps/spotify.svg" width="97" height="96" alt="Spotify">
+  <img src="icons/apps/ytdlp-interface.svg" width="97" height="96" alt="ytdlp-interface">
+  <img src="icons/apps/hyperdown.svg" width="97" height="96" alt="HyperDown">
+  <img src="icons/apps/bluestacks_x.svg" width="97" height="96" alt="BlueStacks X">
+  <img src="icons/apps/cf.svg" width="97" height="96" alt="CF (穿越火线)">
+  <img src="icons/apps/cainxy.svg" width="97" height="96" alt="CainXY">
+</p>
+<!-- apps:end -->
 
-> 理论上支持所有使用 Winsock 的 Windows 应用，以上为已测试和验证过的应用。
+> Ghost 可托管使用 Winsock 的 Windows 应用。添加应用后，请在应用内发起一次网络请求，按[验证步骤](https://ghostproxifier.com/docs-quickstart.html#verify)确认实际出口。
 
 ## 快速使用
 
@@ -185,6 +213,30 @@
 1. 从 [Releases](https://github.com/liliBestCoder/ghost-proxifier-pro/releases) 下载并启动 Ghost Proxifier Pro。
 2. 在界面中配置上游 HTTP / SOCKS5 代理和 DNS 设置。
 3. 将目标程序的快捷方式或 `.exe` 文件拖入窗口，启动代理进程。
+
+### 启动台
+
+按 `Alt+Shift+G`，或右键单击系统托盘中的 Ghost 图标，选择「启动台」。输入应用名，按 `Enter` 启动第一个匹配项，也可以用方向键选择其他结果。按 `Ctrl+K` 或 `/` 可重新聚焦搜索框。
+
+<p align="center">
+  <img src="launchpad.png" width="880" alt="高定浅色主题下的启动台，上方是应用网格，下方是代理终端和搜索框" /><br>
+  <sub>启动台 · 高定浅色。绿点表示应用正在运行，红色数字表示当前连接数。</sub>
+</p>
+
+启动台沿用应用卡片的上游节点和分流规则。点击已运行的应用可将窗口切到前台。在「设置」中可自定义唤醒和搜索快捷键，也可开启「启动台启动后自动收起」。
+
+### AI Agent 路由 Skills
+
+通过 Ghost 启动 AI Agent 后，可以让它在拉取公网依赖时走上游，访问公司内网时走直连，无需把 `node.exe` 或 `python.exe` 长期设为直连。
+
+在应用配置中展开「路由名单」，点击「打开 Skills 目录」，按 `INSTALL.md` 为所用的 AI Agent 安装技能。安装后，在提示词开头加上对应指令。
+
+| 提示词示例 | 本轮终端命令的路由方式 |
+| --- | --- |
+| `/upstream 从 npm 查询 TypeScript 的最新版本` | 使用为 AI Agent 配置的上游代理节点 |
+| `/no-upstream 检查公司内网 Git 仓库是否可访问` | 绕过上游，使用本地网络直连。也可用 `/direct` |
+
+这两个指令只影响 AI Agent 本轮执行的终端命令，不会修改应用卡片的路由规则。
 
 ## 架构概览
 

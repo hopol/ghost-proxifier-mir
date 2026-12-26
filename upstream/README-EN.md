@@ -77,26 +77,43 @@ Open **Plugins** in the client sidebar to browse and one-click install official 
 <table>
   <tbody><tr>
     <td width="33%" valign="top">
-      <a href="https://github.com/liliBestCoder/ghost-chrome-launcher" target="_blank"><img src="icons/plugins/chrome-launcher.png" width="44" height="44" alt="Chrome Launcher" /></a><br>
+      <a href="https://github.com/liliBestCoder/ghost-chrome-launcher" target="_blank"><img src="icons/plugins/chrome-launcher.png?v=1.0.2" width="44" height="44" alt="Chrome Launcher" /></a><br>
       <b><a href="https://github.com/liliBestCoder/ghost-chrome-launcher" target="_blank">Chrome Launcher</a></b> &nbsp;<code>Free</code><br>
       <sub>Isolated user-data dirs, Target aliases &amp; upstream nodes with one-click IP isolation.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/liliBestCoder/ghost-chatgpt-launcher" target="_blank"><img src="icons/plugins/chatgpt-launcher.png" width="44" height="44" alt="ChatGPT Multi-Launcher" /></a><br>
+      <b><a href="https://github.com/liliBestCoder/ghost-chatgpt-launcher" target="_blank">ChatGPT Multi-Launcher</a></b> &nbsp;<code>Free</code><br>
+      <sub>Run multiple accounts with separate profiles and choose a proxy or direct access for each.</sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/liliBestCoder/ghost-flow-stats" target="_blank"><img src="icons/plugins/flow-stats.png" width="44" height="44" alt="Flow Stats" /></a><br>
       <b><a href="https://github.com/liliBestCoder/ghost-flow-stats" target="_blank">Flow Stats</a></b> &nbsp;<code>Free</code><br>
       <sub>SQLite traffic history with trends, hourly heatmaps, Top-10 rankings &amp; monthly quotas.</sub>
     </td>
+  </tr></tbody>
+  <tbody><tr>
     <td width="33%" valign="top">
       <a href="https://github.com/xieyos/ghost-plugin-port-forwarder" target="_blank"><img src="icons/plugins/port-forwarder.png" width="44" height="44" alt="Port Forwarder" /></a><br>
       <b><a href="https://github.com/xieyos/ghost-plugin-port-forwarder" target="_blank">Port Forwarder</a></b> &nbsp;<code>Free</code><br>
       <sub>Maps local ports to remote hosts with full TCP/UDP support, direct or via proxy nodes.</sub>
     </td>
-  </tr></tbody>
-  <tbody><tr>
     <td width="33%" valign="top">
       <a href="https://github.com/liliBestCoder/snagbox" target="_blank"><img src="icons/plugins/snagbox.png" width="44" height="44" alt="Snagbox" /></a><br>
       <b><a href="https://github.com/liliBestCoder/snagbox" target="_blank">Snagbox</a></b> &nbsp;<code>Paid</code><br>
       <sub>Traffic capture &amp; structured SQLite analysis for AI Agents exposed via standard MCP.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/liliBestCoder/ghost-plugin-tunnels" target="_blank"><img src="icons/plugins/tunnels.png" width="44" height="44" alt="Tunnels" /></a><br>
+      <b><a href="https://github.com/liliBestCoder/ghost-plugin-tunnels" target="_blank">Tunnels</a></b> &nbsp;<code>Paid</code><br>
+      <sub>Manage SSH port forwarding and FRP tunnels with automatic reconnection. Includes a 7-day trial.</sub>
+    </td>
+  </tr></tbody>
+  <tbody><tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/liliBestCoder/ghost-pat-all-in-one" target="_blank"><img src="icons/plugins/pat-all-in-one.png" width="44" height="44" alt="PAT All in One" /></a><br>
+      <b><a href="https://github.com/liliBestCoder/ghost-pat-all-in-one" target="_blank">PAT All in One</a></b> &nbsp;<code>Paid</code><br>
+      <sub>Manage Git and SSH credentials with per-process access and local MCP support. Free 7-day trial.</sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/liliBestCoder/ghost-plugin-events-viewer" target="_blank"><img src="icons/plugins/events-viewer.svg" width="44" height="44" alt="Events Viewer" /></a><br>
@@ -122,6 +139,8 @@ Open **Plugins** in the client sidebar to browse and one-click install official 
 
 ## Core Features
 
+- **[Launchpad](#launchpad) (new in v1.3.1)** — Press `Alt+Shift+G` to find and launch a configured app or proxy terminal, or switch to a running window.
+- **[AI Agent Routing Skills](#ai-agent-routing-skills)** — Start a prompt with `/upstream` or `/no-upstream` to choose how your AI Agent routes terminal commands for that turn.
 - **System-Level Security Service & Zero-Plaintext Credentials (v1.3.0+)**: Watchdog runs as a Windows service that seals upstream proxy credentials at rest and sends `CONNECT` handshakes on apps' behalf; target secrets never touch disk or env vars and are injected directly into target memory.
 - **Full TCP & UDP Protocol Support**: Completely captures network traffic for target processes. Transparently routes both TCP connections (HTTP, HTTPS, WebSocket, etc.) and UDP datagrams (games, voice, DNS, etc.) through HTTP / SOCKS5 proxies.
 - **No Virtual Adapters, Zero Kernel Drivers**: Requires no TUN/TAP adapters, no WFP kernel drivers, and no routing table modifications. Extremely lightweight, strictly isolated to chosen processes, and completely eliminates bluescreens or global network disruptions.
@@ -135,34 +154,43 @@ Open **Plugins** in the client sidebar to browse and one-click install official 
 
 ## Supported Apps
 
-<table width="100%" style="table-layout: fixed;">
-  <tr>
-    <td align="center" width="10%"><img src="icons/chrome.exe.png" width="40" alt="Chrome"><br><sub>Chrome</sub></td>
-    <td align="center" width="10%"><img src="icons/msedge.exe.png" width="40" alt="MS Edge"><br><sub>MS Edge</sub></td>
-    <td align="center" width="10%"><img src="icons/firefox.exe.png" width="40" alt="Firefox"><br><sub>Firefox</sub></td>
-    <td align="center" width="10%"><img src="icons/claude_desktop.png" width="40" alt="Claude Desktop"><br><sub>Claude Desktop</sub></td>
-    <td align="center" width="10%"><img src="icons/claude.exe.png" width="40" alt="Claude Code"><br><sub>Claude Code</sub></td>
-    <td align="center" width="10%"><img src="icons/Codex.png" width="40" alt="Codex"><br><sub>Codex</sub></td>
-    <td align="center" width="10%"><img src="icons/antigravity.exe.png" width="40" alt="Antigravity"><br><sub>Antigravity</sub></td>
-    <td align="center" width="10%"><img src="icons/node.png" width="40" alt="Node.js"><br><sub>Node.js</sub></td>
-    <td align="center" width="10%"><img src="icons/python.exe.png" width="40" alt="Python"><br><sub>Python</sub></td>
-    <td align="center" width="10%"><img src="icons/ssh.png" width="40" alt="SSH"><br><sub>SSH</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="icons/finalshell.exe.png" width="40" alt="FinalShell"><br><sub>FinalShell</sub></td>
-    <td align="center"><img src="icons/xshell.exe.png" width="40" alt="Xshell"><br><sub>Xshell</sub></td>
-    <td align="center"><img src="icons/mysqlworkbench.exe.png" width="40" alt="MySQL Workbench"><br><sub>MySQL Workbench</sub></td>
-    <td align="center"><img src="icons/bluestacks_x.png" width="40" alt="BlueStacks X"><br><sub>BlueStacks X</sub></td>
-    <td align="center"><img src="icons/cmd.exe.png" width="40" alt="CMD"><br><sub>CMD</sub></td>
-    <td align="center"><img src="icons/powershell.exe.png" width="40" alt="PowerShell"><br><sub>PowerShell</sub></td>
-    <td align="center"><img src="icons/cf.exe.png" width="40" alt="CF (CrossFire)"><br><sub>CF</sub></td>
-    <td align="center"><img src="icons/hyperdown.png" width="40" alt="HyperDown"><br><sub>HyperDown</sub></td>
-    <td align="center"><img src="icons/mstsc.exe.png" width="40" alt="MSTSC (Remote Desktop)"><br><sub>MSTSC</sub></td>
-    <td align="center"><img src="icons/multilogin.exe.png" width="40" alt="Multilogin"><br><sub>Multilogin</sub></td>
-  </tr>
-</table>
+<!-- apps:start -->
+<p align="left">
+  <img src="icons/apps/chrome.svg" width="97" height="96" alt="Chrome">
+  <img src="icons/apps/msedge.svg" width="97" height="96" alt="MS Edge">
+  <img src="icons/apps/firefox.svg" width="97" height="96" alt="Firefox">
+  <img src="icons/apps/chatgpt.svg" width="97" height="96" alt="ChatGPT">
+  <img src="icons/apps/gemini.svg" width="97" height="96" alt="Gemini">
+  <img src="icons/apps/claude_desktop.svg" width="97" height="96" alt="Claude Desktop">
+  <img src="icons/apps/claude.svg" width="97" height="96" alt="Claude Code">
+  <img src="icons/apps/codex.svg" width="97" height="96" alt="Codex">
+  <img src="icons/apps/antigravity.svg" width="97" height="96" alt="Antigravity">
+  <img src="icons/apps/deepseek-harness.svg" width="97" height="96" alt="DeepSeek Harness">
+  <img src="icons/apps/artcraft-launcher.svg" width="97" height="96" alt="ArtCraft Launcher">
+  <img src="icons/apps/fork.svg" width="97" height="96" alt="Fork">
+  <img src="icons/apps/git.svg" width="97" height="96" alt="Git">
+  <img src="icons/apps/node.svg" width="97" height="96" alt="Node.js">
+  <img src="icons/apps/python.svg" width="97" height="96" alt="Python">
+  <img src="icons/apps/ssh.svg" width="97" height="96" alt="SSH">
+  <img src="icons/apps/cmd.svg" width="97" height="96" alt="CMD">
+  <img src="icons/apps/powershell.svg" width="97" height="96" alt="PowerShell">
+  <img src="icons/apps/unigetui.svg" width="97" height="96" alt="UniGetUI">
+  <img src="icons/apps/finalshell.svg" width="97" height="96" alt="FinalShell">
+  <img src="icons/apps/xshell.svg" width="97" height="96" alt="Xshell">
+  <img src="icons/apps/mysqlworkbench.svg" width="97" height="96" alt="MySQL Workbench">
+  <img src="icons/apps/mstsc.svg" width="97" height="96" alt="MSTSC (Remote Desktop)">
+  <img src="icons/apps/rclone-manager.svg" width="97" height="96" alt="RClone Manager">
+  <img src="icons/apps/multilogin.svg" width="97" height="96" alt="Multilogin">
+  <img src="icons/apps/spotify.svg" width="97" height="96" alt="Spotify">
+  <img src="icons/apps/ytdlp-interface.svg" width="97" height="96" alt="ytdlp-interface">
+  <img src="icons/apps/hyperdown.svg" width="97" height="96" alt="HyperDown">
+  <img src="icons/apps/bluestacks_x.svg" width="97" height="96" alt="BlueStacks X">
+  <img src="icons/apps/cf.svg" width="97" height="96" alt="CF (CrossFire)">
+  <img src="icons/apps/cainxy.svg" width="97" height="96" alt="CainXY">
+</p>
+<!-- apps:end -->
 
-> In theory, all Windows applications using Winsock are supported. The list above contains tested and verified applications.
+> Ghost can manage Windows apps that use Winsock. After adding an app, [verify its route](https://ghostproxifier.com/docs-quickstart-en.html#verify) by making a network request from the app itself.
 
 ## Quick Start
 
@@ -171,6 +199,30 @@ Open **Plugins** in the client sidebar to browse and one-click install official 
 1. Download and launch Ghost Proxifier Pro from [Releases](https://github.com/liliBestCoder/ghost-proxifier-pro/releases).
 2. Configure upstream HTTP / SOCKS5 proxy and DNS settings.
 3. Drop the target shortcut or `.exe` file into the window and start the proxied process.
+
+### Launchpad
+
+Press `Alt+Shift+G` or right-click the Ghost icon in the system tray and select **Launchpad**. Type an app name and press `Enter` to launch the first match, or use the arrow keys to select another result. Press `Ctrl+K` or `/` to return to the search box.
+
+<p align="center">
+  <img src="launchpad-en.png" width="880" alt="Launchpad in Ink &amp; Gold Light with an app grid, proxy terminals and a search box" /><br>
+  <sub>Launchpad in Ink &amp; Gold Light. Green dots mark running apps. Red badges show active connection counts.</sub>
+</p>
+
+Launchpad uses the upstream proxy and routing rules saved on each app card. Click a running app to bring its window to the front. In **Settings**, you can customize both shortcuts and enable **Auto-hide Launchpad after launch**.
+
+### AI Agent Routing Skills
+
+Launch your AI Agent through Ghost to fetch public packages through a proxy and reach internal services directly, without a permanent direct rule for `node.exe` or `python.exe`.
+
+In the app configuration, expand **Routing List**, click **Open Skills Folder**, and follow the instructions in `INSTALL.md` for your AI Agent. After installing the skills, start your prompt with the appropriate command.
+
+| Example prompt | Routing for this turn’s terminal commands |
+| --- | --- |
+| `/upstream Check the latest TypeScript version on npm` | Use the upstream proxy configured for your AI Agent |
+| `/no-upstream Check access to our internal Git repository` | Connect directly over the local network. The alias `/direct` also works. |
+
+These skills affect only the terminal commands your AI Agent runs during that turn. They leave the app’s saved routing rules unchanged.
 
 ## Architecture Overview
 
