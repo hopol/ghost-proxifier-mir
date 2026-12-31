@@ -1,5 +1,5 @@
-commit=6cdee131df4483017b1752b66f5f3ec5f7e91428
-timestamp=2026-12-26T08:16:43Z
+commit=ef40611633ed0755a27e1b4d98f5d3263c55d9c4
+timestamp=2026-12-31T09:01:23Z
 upstream_url=https://github.com/liliBestCoder/ghost-proxifier-pro
 upstream_branch=master
-source_ref=v1.3.1-15-g6cdee13
+source_ref=v1.3.1-16-gef40611
